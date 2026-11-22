@@ -19,6 +19,7 @@
 	gap: 10px;
 	color: white;
 	/* полезно */
+	/* Крутая тема, мб на другие страницы тоже добавим */
 	background: url(res/fire.gif) bottom center/100% 300%;
 	-webkit-background-clip: text;
 	background-clip:text;
