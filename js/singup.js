@@ -92,45 +92,69 @@ form.addEventListener('change', updatePrice);
 
 syncCompany();
 (() => {
-	const dialog = document.getElementById('Askaquestion_Window');
-	if (!dialog) return;
+    const dialog = document.getElementById('Askaquestion_Window');
+    if (!dialog) return;
 
-	const form = dialog.querySelector('form');
-	const closeBtn = dialog.querySelector('.close_signup_form');
-	const submitBtn = form.querySelector('button[type="submit"]');
-	const openBtns = document.querySelectorAll('.Askaquestion'); // кнопка «Задать вопрос» в FAQ
+    const form = dialog.querySelector('form');
+    const closeBtn = dialog.querySelector('.close_signup_form');
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const question = form.querySelector('textarea[name="question"]');
+    const questionHint = form.querySelector('.question_hint');
+    const openBtns = document.querySelectorAll('.Askaquestion');
 
-	/* ---------- Открытие / закрытие ---------- */
-	openBtns.forEach((btn) => {
-		btn.addEventListener('click', () => dialog.showModal());
-	});
+    // Открытие формы
+    openBtns.forEach((btn) => {
+        btn.addEventListener('click', () => dialog.showModal());
+    });
 
-	closeBtn.addEventListener('click', () => dialog.close());
+    // Закрытие формы
+    closeBtn.addEventListener('click', () => dialog.close());
 
-	dialog.addEventListener('click', (e) => {
-		if (e.target !== dialog) return;
-		const r = dialog.getBoundingClientRect();
-		const inside =
-			e.clientX >= r.left && e.clientX <= r.right &&
-			e.clientY >= r.top && e.clientY <= r.bottom;
-		if (!inside) dialog.close();
-	});
+    dialog.addEventListener('click', (e) => {
+        if (e.target === dialog) {
+            dialog.close();
+        }
+    });
 
-	form.addEventListener('submit', (e) => {
-		e.preventDefault(); // не перезагружать страницу
+    // Скрываем подсказку при исправлении вопроса
+    question.addEventListener('input', () => {
+        if (question.value.trim().length >= 5) {
+            questionHint.hidden = true;
+        }
+    });
 
-		const data = Object.fromEntries(new FormData(form));
-		data.comment = data.comment.trim();
+    // Отправка формы
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
 
-		const oldText = submitBtn.textContent;
-		submitBtn.textContent = 'Отправлено ✓';
-		submitBtn.disabled = true;
+        const questionText = question.value.trim();
 
-		setTimeout(() => {
-			dialog.close();
-			form.reset();
-			submitBtn.textContent = oldText;
-			submitBtn.disabled = false;
-		}, 1200);
-	});
+        // Проверка вопроса
+        if (questionText.length < 5) {
+            questionHint.hidden = false;
+            question.focus();
+            return;
+        }
+
+        questionHint.hidden = true;
+
+        const data = Object.fromEntries(new FormData(form));
+        data.question = questionText;
+
+        // Здесь в будущем можно отправить data на сервер
+
+        const oldText = submitBtn.textContent;
+
+        submitBtn.textContent = 'Отправлено ✓';
+        submitBtn.disabled = true;
+
+        setTimeout(() => {
+            dialog.close();
+            form.reset();
+
+            questionHint.hidden = true;
+            submitBtn.textContent = oldText;
+            submitBtn.disabled = false;
+        }, 1200);
+    });
 })();

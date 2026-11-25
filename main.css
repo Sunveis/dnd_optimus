@@ -294,6 +294,17 @@ details[open] .faq_toggle {
 	background-color: white;
 }
 
+.question_hint {
+  display: block;
+  color: #d93025;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.question_hint[hidden] {
+  display: none;
+}
+
 /* Footer */
 .shortinfo {
 	background-color: black;

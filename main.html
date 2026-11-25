@@ -292,6 +292,7 @@
             <h2>Задать вопрос</h2>
             <button type="button" class="close_signup_form">&times;</button>
         </div>
+
         <form>
             <label class="contact_info_quest">
                 <span>Имя или ник</span>
@@ -300,14 +301,23 @@
 
             <label class="contact_info_quest">
                 <span>Telegram или телефон</span>
-                <input type="text" name="contact" autocomplete="tel" placeholder="@nickname или +7 900 123-45-67" required>
-                <span class="hint">Укажите телефон или Telegram-ник, например: +7 900 123-45-67 или @nickname</span>
+                <input type="text" name="contact"
+                       autocomplete="tel"
+                       placeholder="@nickname или +7 900 123-45-67"
+                       required>
+                <span class="hint">
+                    Укажите телефон или Telegram-ник, например: +7 900 123-45-67 или @nickname
+                </span>
             </label>
-                
+
             <label class="question_text">
-                <span>Ваш вопрос </span>
-                <textarea name="required" rows="2"></textarea>
+                <span>Ваш вопрос</span>
+                <textarea name="question" rows="2"></textarea>
+                <span class="question_hint" hidden>
+                    Вопрос должен содержать минимум 5 символов.
+                </span>
             </label>
+
             <button class="Askaquestion_Window" type="submit">Отправить</button>
         </form>
     </div>
