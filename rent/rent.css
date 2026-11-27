@@ -70,7 +70,7 @@ nav a {
 
 .terms {
 	margin-top: 75px;
-	padding: 0 200px 0 250px;
+	padding: 0 200px 0 200px;
 }
 
 .cards {
@@ -79,15 +79,19 @@ nav a {
 
 	margin-bottom: 50px;
 
-	margin-left: 200px;
-	margin-right: 200px;
+	margin-left: 0px;
+	margin-right: 0px;
 }
-
+.leftCards{
+	margin-right: 210px;
+}
+.rightCards{
+	margin-right: 20px;
+}
 .card {
 	margin-top: 15px;
 	background-color: black;
 	padding: 5px;
-
 	border: 1px solid gray;
 	border-radius: 15px;
 }
@@ -104,8 +108,8 @@ nav a {
 	border: 1px solid grey;
 	border-radius: 15px;
 
-	margin-left: 250px;
-	margin-right: 250px;
+	margin-left: 200px;
+	margin-right: 200px;
 
 	justify-items: left;
 }
@@ -184,4 +188,55 @@ nav a {
 	color: white;
 	list-style: none;
 	padding: 0;
+}
+@media (max-width: 480px){
+	.renth1,
+    .terms{
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+	.cards {
+		flex-direction: column;
+		margin-left: 10px;
+		margin-right: 10px;
+	}
+
+	
+	.card p{
+		font-size: 18px;
+	} 
+	.contactText h2{
+		font-size: 20px;
+	}
+	.contactText p{
+		font-size: 18px;
+	}
+	.contactForRent{
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+	.contacts a {
+		display: block;
+		padding-bottom: 10px;
+	}
+
+	/* footer mob */
+	.shortinfo div{
+		border-bottom: 2px solid gray;
+	}
+	.shortinfo_contetn{
+		flex-direction: column;
+	}
+	.logo2 {
+		width: auto;
+	}
+	.logo2 a {
+		font-size: 18px;
+	}
+	.logo2 p {
+		font-size: 14px;
+	}
+	
+
 }

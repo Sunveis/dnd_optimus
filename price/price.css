@@ -243,3 +243,76 @@ nav a {
 	list-style: none;
 	padding: 0;
 }
+
+
+
+/* Мобильная версия */
+@media (max-width: 480px){
+	/* Текст mob */
+	.Priceh1p h1,
+	.Priceh1p p{
+        padding-left: 16px;
+        padding-right: 10px;
+    }
+
+
+	/* Тарифы mob */
+	.Tariff {
+		margin: 0 20px 30px;
+	}
+	
+	.PriceInfo {
+		flex-direction: column;
+		margin: 0 16px 30px;
+	}
+
+	.PriceInfo1{
+		padding: 20px 16px;
+		
+	}
+	
+	.price p {
+		margin: 0;
+		font-size: 18px;
+	}
+
+	/* Тимбилдинги и праздники mob */
+	.teambuilding{
+		margin: 0 20px 30px;
+		padding: 20px 16px;
+	}
+
+	.teambuildingtextandbutton{
+		flex-direction: column;
+	}
+	.teambb p {
+		margin: 0;
+		padding: 5px;
+		font-size: 20px;
+	}
+
+	.teambuildingtextandbutton button {
+		width: 100%;
+	}
+
+
+
+	/* footer mob */
+	.shortinfo div{
+		border-bottom: 2px solid gray;
+	}
+	.shortinfo_contetn{
+		flex-direction: column;
+	}
+	.logo2 {
+		width: auto;
+	}
+	.logo2 a {
+		font-size: 18px;
+	}
+	.logo2 p {
+		font-size: 14px;
+	}
+	
+
+}
