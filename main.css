@@ -684,7 +684,6 @@ input::placeholder{
 		font-size: 14px;
 	}
 
-<<<<<<< HEAD
 
 	.signup_form,
 	.Askaquestion_form {
@@ -721,6 +720,4 @@ input::placeholder{
 	.field_comment{
 		padding-top: 15px;
 	}
-=======
->>>>>>> ecc1aaa1337ef608ddc51208e7bcf7bbd8ceac52
 }
