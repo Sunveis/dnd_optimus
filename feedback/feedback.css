@@ -152,3 +152,43 @@ nav a {
 	list-style: none;
 	padding: 0;
 }
+@media (max-width: 480px){
+	.feedbackh1,
+    .WhatDoTheCardsSay,
+    .cards {
+        padding-left: 16px;
+        padding-right: 10px;
+    }
+
+	.cards {
+		flex-direction: column;
+	}
+
+	.leftCards,
+	.rightCards {
+		margin:  16px;
+	}
+	.card p{
+		font-size: 18px;
+	}
+
+
+
+	.shortinfo div{
+		border-bottom: 2px solid gray;
+	}
+	.shortinfo_contetn{
+		flex-direction: column;
+	}
+	.logo2 {
+		width: auto;
+	}
+	.logo2 a {
+		font-size: 18px;
+	}
+	.logo2 p {
+		font-size: 14px;
+	}
+	
+
+}
