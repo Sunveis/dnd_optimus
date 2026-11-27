@@ -75,12 +75,17 @@ nav a {
 .bzzbuttons {
 	display: flex;
 	gap: 15px;
+	list-style: none;
+	text-decoration: none;
 }
 
 .bzzbuttons button {
 	color: white;
 	background-color: black;
 	cursor: pointer;
+	list-style: none;
+	text-decoration: none;
+
 }
 
 .bzz button {
@@ -88,6 +93,8 @@ nav a {
 	gap: 15px;
 	padding: 10px 20px;
 	border-radius: 20px;
+	list-style: none;
+	text-decoration: none;
 }
 
 .summarygame {
@@ -269,6 +276,9 @@ details summary {
 	justify-content: space-between;
 	font-size: 24px;
 }
+.faq_item p{
+	color:rgb(40, 39, 39);
+}
 .faq_item span{
 	font-size: 18px;
 }
@@ -292,6 +302,17 @@ details[open] .faq_toggle {
 }
 .Askaquestion:hover {
 	background-color: white;
+}
+
+.question_hint {
+  display: block;
+  color: #d93025;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.question_hint[hidden] {
+  display: none;
 }
 
 /* Footer */
@@ -324,6 +345,7 @@ details[open] .faq_toggle {
 
 .logo2 p {
 	color: white;
+	font-size:18px;
 }
 
 
@@ -575,4 +597,130 @@ input::placeholder{
 .Askaquestion_Window button[type="submit"]:hover {
 	background-color: rgb(179, 179, 179);
 	border: 1px solid black;
+}
+
+/* Мобильная голда */
+@media (max-width: 480px){
+	.bzz {
+		margin-left: 16px;
+		margin-right: 16px;
+		padding: 90px 15px 10px 15px;
+	}
+	.bzz p {
+		font-size: 16px;
+	}
+	.bzzbuttons {
+		display: flex;
+	}
+	.bzz button {
+		justify-content: center;
+	}
+	.summarygame div>dd{
+		font-size: 18px;
+	}
+	.summarygame div>dt{
+		font-size: 12px;
+	}
+	.htgig_p,
+	.htgig_h1{
+		margin-left: 16px;
+		margin-right: 16px;
+	}
+	
+	.Howthegameisgoing ol {
+		margin-left: 16px;
+		margin-right: 16px;
+		flex-direction: column; 
+	}
+	.mm{
+		margin-left: 16px;
+		margin-right: 16px;
+		padding: 5px 0px;
+		font-size: 12px;
+	}
+
+	.Whotheclubisfor ol{
+		margin-left: 16px;
+		margin-right: 16px;
+		flex-direction: column;
+	}
+	.feedbackEntry{
+		margin-left: 16px;
+		margin-right: 16px;
+	}
+	.feedbackText {
+		font-size: 16px;
+	}
+	.feedbackAuthor {
+		font-size: 12px;
+	}
+	.fullFeedbackLink {margin-left: 16px;}
+
+	.faq {
+		margin-left: 16px;
+		Margin-right: 16px;
+	}
+	.faq_content{
+		padding: 12px 16px;
+	}
+	.faq_item summary{
+		font-size: 18px;
+	}
+	
+
+	.shortinfo div{
+		border-bottom: 2px solid gray;
+	}
+	.shortinfo_contetn{
+		flex-direction: column;
+	}
+	.logo2 {
+		width: auto;
+	}
+	.logo2 a {
+		font-size: 18px;
+	}
+	.logo2 p {
+		font-size: 14px;
+	}
+
+<<<<<<< HEAD
+
+	.signup_form,
+	.Askaquestion_form {
+		padding: 20px 16px;
+	}
+	.signup_form_header h2,
+	.Askaquestion_header h2 {
+		font-size: 20px;
+	}
+	.signup input[type="text"],
+	.field .signup input[type="number"]{
+		width: 90%;
+		height: 20px;
+	}
+
+	textarea{
+		width: 90%;
+		height: 30px;
+	}
+	.row {
+		flex-direction: column;	
+		gap:10px;
+	}
+	.row .field{
+		padding-top: 10px;
+	}
+	.group legend{
+		padding-top:15px;
+	}
+	.field_tabo{
+		padding-top: 15px;
+		padding-bottom:5px ;
+	}
+	.field_comment{
+		padding-top: 15px;
+	}
+=======
+>>>>>>> ecc1aaa1337ef608ddc51208e7bcf7bbd8ceac52
 }
