@@ -5,7 +5,8 @@
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<link rel="stylesheet" href="main.css">
-    <title>Main</title>
+		<script src="js/header.js" defer></script>
+        <title>Main</title>
 </head>
 <!--бурмалда---->
 <body>
@@ -17,7 +18,7 @@
     		</a>
   	</div>
 
-    <nav>
+    <nav id="mainnav">
     		<ul>
         		<li><a href="./main.html">Главная</a></li>
 						<li><a href="../gallery/gallery.html">Галерея</a></li>
@@ -33,8 +34,11 @@
         		<li><a href="https://vk.ru/foot.fetishism.dishwasher" target="_blank" rel="noopener noreferrer"> <img src="../res/VK.svg" alt="VK" width="30"> </a></li>
         		<li><a href="https://t.me/Dnd_optimus" target="_blank" rel="noopener noreferrer"> <img src="../res/Telegram.svg" alt="Telegram" width="30"> </a></li>
 				</ul>
-    		<button>Записаться</button>
+    		<button type="button" data-open-signup>Записаться</button>
 		</div>
+		<button class="burger" type="button"  aria-controls="mainnav">
+			<span></span><span></span><span></span>
+		</button>
 </header>
 <main>
     <div class="bzz">
@@ -117,12 +121,10 @@
     <section class="MiniFeedback">
 				<p class="htgig_p">Отзыв</p>
       	<h1 class="htgig_h1">Что говорят игроки?</h1>
-
 				<div class="feedbackEntry">
-						<p class="feedbackText">«Пришли впервые, ничего не знали про правила — через десять минут уже стали Голда Праймами. Мастер невероятный.»</p>
-						<p class="feedbackAuthor">- Атомный Артем</p>
+                    <p class="feedbackText">«Пришли впервые, ничего не знали про правила — через десять минут уже стали Голда Праймами. Мастер невероятный.»</p>
+                    <p class="feedbackAuthor">- Атомный Артем</p>
 				</div>
-
 				<a class="fullFeedbackLink" href="./feedback/feedback.html">Больше отзывов ></a>
 		</section>
 
