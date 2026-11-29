@@ -141,9 +141,9 @@
                     Приключение для коллег 
                     или праздник для друзей: сценарий подбираем под состав, повод и длительность. Мастер, персонажи, реквизит и чай включены.
                 </p>
-                <p>от 15000 ₽</p>
+                <p class="event-price" style="margin-top: 15px; font-size: 24px;"></p>
                 </div>
-                <button>Обсудить событие</button>
+                <button data-open-signup>Обсудить событие</button>
             </div>
         </div>
     </section>
@@ -177,11 +177,11 @@
 <dialog class="signup" id="signup">
     <div class="signup_form">
         <div class="signup_form_header">
-            <h2>Записаться на игру</h2>
+            <h2>Обсудить событие</h2>
             <button type="button" class="close_signup_form">&times;</button>
         </div>
         <form>
-            <fieldset class="group">
+            <!-- <fieldset class="group">
                 <legend>Тип записи</legend>
                 <label class="card">
                     <input type="radio" name="typerecord" value="standard" checked>
@@ -196,10 +196,15 @@
                     <span>Своя компания (от 5 человек, фиксированная цена)</span>
                 </label>
                 <p class="hint">«Своя компания» доступна от 5 человек — для меньшей группы выберите обычную запись.</p>
-            </fieldset>
+            </fieldset> -->
 
             <label class="field">
-                <span>Имя или ник</span>
+                <span>Компания</span>
+                <input type="text" name="company" required>
+            </label>
+
+            <label class="field">
+                <span>Контактное лицо</span>
                 <input type="text" name="name" autocomplete="name" required>
             </label>
 
@@ -211,16 +216,16 @@
 
             <div class="row">
                 <label class="field">
-                    <span>Количество человек</span>
-                    <input type="number" name="people" id="people" inputmode="numeric" min="1" max="6" value="2">
+                    <span>Число участников <span class="spanoptional">(необязательно)</span></span>
+                    <input type="text" name="people" id="people" inputmode="numeric" value="2">
                 </label>
                 <label class="field">
-                    <span>Дата</span>
+                    <span>Желаемая дата <span class="spanoptional">(необязательно)</span></span>
                     <input type="date" name="date">
                 </label>
             </div>
 
-            <fieldset class="group">
+            <!-- <fieldset class="group">
                 <legend>Формат</legend>
                 <div class="row">
                     <label class="card"><input type="radio" name="format" value="day"><span>День, 12:00–17:00</span></label>
@@ -254,17 +259,17 @@
             <label class="field_tabo">
                 <span>Запрещённые темы и пожелания по вселенной <span class="spanoptional">(необязательно)</span></span>
                 <textarea name="taboo" rows="2"></textarea>
-            </label>
+            </label> -->
 
             <label class="field_comment">
-                <span>Комментарий <span class="spanoptional">(необязательно)</span></span>
+                <span>Пожелания по сценарию <span class="spanoptional">(необязательно)</span></span>
                 <textarea name="comment" rows="2"></textarea>
             </label>
 
-            <div class="total">
+            <!-- <div class="total">
                 <p class="itog_text">Итоговая стоимость</p>
                 <p class="itog"></p>
-            </div>
+            </div> -->
             <button type="submit">Отправить</button>
         </form>
     </div>

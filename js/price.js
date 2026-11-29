@@ -21,3 +21,25 @@ function setDiscount(percent) {
 document.addEventListener('DOMContentLoaded', function () {
     setDiscount(0);
 });
+
+
+const dialog = document.getElementById('signup');
+const form = dialog.querySelector('form');
+
+const closeBtn = dialog.querySelector('.close_signup_form');
+const people = document.getElementById('people');
+
+
+document.querySelectorAll('[data-open-signup]').forEach((btn) => {
+	btn.addEventListener('click', () => dialog.showModal());
+});
+
+closeBtn.addEventListener('click', () => dialog.close());
+
+dialog.addEventListener('click', (e) => {
+	if (e.target === dialog) dialog.close();
+});
+
+const price = 15000;
+const priceText = price != null && price !== '' ? `от ${price} ₽` : 'Цена по запросу';
+document.querySelector('.event-price').textContent = priceText;
