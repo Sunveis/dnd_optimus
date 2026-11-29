@@ -83,6 +83,11 @@ people.addEventListener('input', syncCompany);
 alone.addEventListener('change', () => {
 	if (alone.checked) {
 		people.value = 1;
+		people.disabled = true;
+		syncCompany();
+	}
+	else {
+		people.disabled = false;
 		syncCompany();
 	}
 });
