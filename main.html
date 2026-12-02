@@ -31,8 +31,8 @@
 
 		<div class="vktgandbutton">
     		<ul>
-        		<li><a href="https://vk.ru/foot.fetishism.dishwasher" target="_blank" rel="noopener noreferrer"> <img src="../res/VK.svg" alt="VK" width="30"> </a></li>
-        		<li><a href="https://t.me/Dnd_optimus" target="_blank" rel="noopener noreferrer"> <img src="../res/Telegram.svg" alt="Telegram" width="30"> </a></li>
+        		<li><a href="https://vk.ru/foot.fetishism.dishwasher" target="_blank" rel="noopener noreferrer"> <img src="./res/VK.svg" alt="VK" width="30"> </a></li>
+        		<li><a href="https://t.me/Dnd_optimus" target="_blank" rel="noopener noreferrer"> <img src="./res/Telegram.svg" alt="Telegram" width="30"> </a></li>
 				</ul>
     		<button type="button" data-open-signup>Записаться</button>
 		</div>
@@ -167,7 +167,7 @@
         <button class="Askaquestion">Задать вопрос</button>
     </section>
 </main>
-<footer class="shortinfo" >
+<footer class="shortinfo">
 		<div class="shortinfo_contetn">
     		<div class="logo2">
         		<a href="./heaven/microwave.html" style="text-decoration: none; cursor: default;">
@@ -186,8 +186,8 @@
         <div class="socialmedia2" style="border: none;">
             <p>Мы в соцсетях</p>
             <ul>
-                <li><a href="https://vk.ru/foot.fetishism.dishwasher" target="_blank" rel="noopener noreferrer"> <img src="../res/VK.svg" alt="VK" width="30"> </a></li>
-                <li><a href="https://t.me/Dnd_optimus" target="_blank" rel="noopener noreferrer"> <img src="../res/Telegram.svg" alt="Telegram" width="30"> </a></li>
+                <li><a href="https://vk.ru/foot.fetishism.dishwasher" target="_blank" rel="noopener noreferrer"> <img src="./res/VK.svg" alt="VK" width="30"> </a></li>
+                <li><a href="https://t.me/Dnd_optimus" target="_blank" rel="noopener noreferrer"> <img src="./res/Telegram.svg" alt="Telegram" width="30"> </a></li>
 				</ul>
         </div>
 		</div>
@@ -235,15 +235,15 @@
                 </label>
                 <label class="field">
                     <span>Дата</span>
-                    <input type="date" name="date">
+                    <input type="date" name="date" required>
                 </label>
             </div>
 
             <fieldset class="group">
                 <legend>Формат</legend>
                 <div class="row">
-                    <label class="card"><input type="radio" name="format" value="day"><span>День, 12:00–17:00</span></label>
-                    <label class="card"><input type="radio" name="format" value="evening"><span>Вечер, 18:30–23:30</span></label>
+                    <label class="card"><input type="radio" name="format" value="day" required><span>День, 12:00–17:00</span></label>
+                    <label class="card"><input type="radio" name="format" value="evening" required><span>Вечер, 18:30–23:30</span></label>
                 </div>
             </fieldset>
 
@@ -324,6 +324,7 @@
         </form>
     </div>
 </dialog>
+<script src="./js/api-config.js"></script>
 <script src="./js/singup.js"></script>
 </body>
 </html>

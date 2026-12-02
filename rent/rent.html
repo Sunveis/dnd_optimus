@@ -6,6 +6,7 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<link rel="stylesheet" href="rent.css">
 		<script src="../js/header.js" defer></script>
+		<script src="../js/api-config.js" defer></script>
 		<script src="../js/singup.js" defer></script>
     <title>Аренда</title>
 </head>
@@ -150,15 +151,15 @@
                 </label>
                 <label class="field">
                     <span>Дата</span>
-                    <input type="date" name="date">
+                    <input type="date" name="date" required>
                 </label>
             </div>
 
             <fieldset class="group">
                 <legend>Формат</legend>
                 <div class="row">
-                    <label class="card"><input type="radio" name="format" value="day"><span>День, 12:00–17:00</span></label>
-                    <label class="card"><input type="radio" name="format" value="evening"><span>Вечер, 18:30–23:30</span></label>
+                    <label class="card"><input type="radio" name="format" value="day" required><span>День, 12:00–17:00</span></label>
+                    <label class="card"><input type="radio" name="format" value="evening" required><span>Вечер, 18:30–23:30</span></label>
                 </div>
             </fieldset>
 
