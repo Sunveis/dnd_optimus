@@ -494,3 +494,12 @@ input::placeholder{
 	}
 
 }
+
+/* запасной текст вместо карты */
+.map-fallback {
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    font-size: 18px;
+    line-height: 1.4;
+}

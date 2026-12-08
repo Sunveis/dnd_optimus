@@ -273,14 +273,22 @@
 
         if (peopleInput && form.elements.typerecord) {
             peopleInput.addEventListener('input', syncCompany);
-            aloneOption?.addEventListener('change', () => {
-                if (aloneOption.checked) {
-                    peopleInput.value = 1;
-                    peopleInput.disabled = true;
-                } else {
-                    peopleInput.disabled = false;
-                }
-                syncCompany();
+            // «change» у радиокнопки срабатывает только на той, что стала выбранной,
+            // поэтому слушаем все варианты типа записи, а не только «Я один(а)».
+            let peopleBeforeAlone = peopleInput.value;
+            form.querySelectorAll('input[name="typerecord"]').forEach(option => {
+                option.addEventListener('change', () => {
+                    if (aloneOption?.checked) {
+                        if (!peopleInput.disabled) peopleBeforeAlone = peopleInput.value;
+                        peopleInput.value = 1;
+                        peopleInput.disabled = true;
+                    } else if (peopleInput.disabled) {
+                        peopleInput.disabled = false;
+                        peopleInput.value = peopleBeforeAlone && Number(peopleBeforeAlone) > 1 ? peopleBeforeAlone : 2;
+                    }
+                    clearFieldError(peopleInput);
+                    syncCompany();
+                });
             });
             form.addEventListener('input', updatePrice);
             form.addEventListener('change', updatePrice);
